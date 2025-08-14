@@ -1,0 +1,164 @@
+.top-traders-section {
+    margin-bottom: 2rem;
+  }
+  
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .section-title {
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  
+  .view-all-btn {
+    background: linear-gradient(45deg, #00d4ff, #0099cc);
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: transform 0.2s;
+  }
+  
+  .view-all-btn:hover {
+    transform: scale(1.05);
+  }
+  
+  .traders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .trader-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .trader-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 212, 255, 0.15);
+  }
+  
+  .trader-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .trader-avatar {
+    position: relative;
+  }
+  
+  .trader-avatar img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .status-indicator {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid #1a1a2e;
+  }
+  
+  .status-indicator.online { background: #4ade80; }
+  .status-indicator.away { background: #fbbf24; }
+  .status-indicator.offline { background: #6b7280; }
+  
+  .trader-info {
+    flex: 1;
+  }
+  
+  .trader-name {
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+  
+  .trader-status {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.875rem;
+    text-transform: capitalize;
+  }
+  
+  .trader-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .stat-item {
+    text-align: center;
+  }
+  
+  .stat-label {
+    display: block;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .stat-value {
+    color: white;
+    font-weight: 600;
+  }
+  
+  .stat-value.positive {
+    color: #4ade80;
+  }
+  
+  .stat-value.negative {
+    color: #f87171;
+  }
+  
+  .trader-actions {
+    display: flex;
+    gap: 0.75rem;
+  }
+  
+  .follow-btn, .copy-btn {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .follow-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+  }
+  
+  .follow-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  .copy-btn {
+    background: linear-gradient(45deg, #00d4ff, #0099cc);
+    color: white;
+  }
+  
+  .copy-btn:hover {
+    transform: scale(1.05);
+  }

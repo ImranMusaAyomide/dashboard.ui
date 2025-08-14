@@ -1,0 +1,57 @@
+.price-ticker {
+  width: 100%;
+  background: #111; /* Dark background for contrast */
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.ticker-scroll {
+  display: flex;
+  animation: ticker 30s linear infinite; /* Makes the ticker scroll continuously */
+  width: max-content; /* Ensure the scroll container fits all content */
+}
+
+.ticker-item {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 14px;
+  flex-shrink: 0; /* Prevent items from shrinking */
+  white-space: nowrap; /* Keep text on one line */
+}
+
+.coin-symbol {
+  font-weight: bold;
+  margin-right: 10px;
+  color: #ffcc00;
+}
+
+.coin-price {
+  margin-right: 10px;
+}
+
+.coin-change {
+  font-weight: bold;
+}
+
+.coin-change.positive {
+  color: #4caf50; /* Green for positive change */
+}
+
+.coin-change.negative {
+  color: #f44336; /* Red for negative change */
+}
+
+/* Smooth scrolling animation */
+@keyframes ticker {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
